@@ -1,0 +1,21 @@
+# config/qprm_config.yaml
+# 框架设置：使用 OpenAI 兼容 API 作为生成器
+framework: openai
+
+# 数据路径
+corpus_path: "D:/PyTest/programs/Q-PRM/data/wiki18_100w.jsonl"
+index_path: "D:/PyTest/programs/Q-PRM/data/indexes/wiki18_100w_e5_flat.index"
+
+# 检索配置
+retrieval_method: "e5"
+retrieval_model_path: "intfloat/e5-base-v2"
+retrieval_topk: 5
+
+# 生成模型 API 配置（阿里云通义千问）
+generator_model: "qwen-max"
+openai_setting:
+  api_key: ""  # 替换为你的真实 API-Key
+  base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+
+# 评估指标
+metrics: ["em", "f1"]
