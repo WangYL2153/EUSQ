@@ -1,1 +1,1 @@
-Q-SAR: Adaptive RAG Query Rewriting via Epistemic Uncertainty Driven Search and Q-Value Guided Preference  Alignment
+APR: Adaptive Query Rewriting with Process‑Guided Search for Retrieval‑Augmented Generation
