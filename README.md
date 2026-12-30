@@ -1,1 +1,1 @@
-APR: Adaptive Query Rewriting with Process‑Guided Search for Retrieval‑Augmented Generation
+EUSQ: Epistemic Uncertainty-Driven Search and Q-Guided DPO for Adaptive RAG Query Rewriting
