@@ -19,19 +19,6 @@ After training, the rewriter autonomously performs rewriting / termination decis
 
 ---
 
-## Citation
-
-```bibtex
-@article{li2026eusq,
-  title     = {EUSQ: Epistemic Uncertainty-Driven Search and Q-Guided DPO for Adaptive RAG Query Rewriting},
-  author    = {Pu Li and Yunlong Wang and Yafeng Chen and Min Huang and Yuncheng Jiang and Yong Tang},
-  journal   = {Applied Sciences},
-  year      = {2026},
-  publisher = {MDPI}
-}
-```
-
----
 
 ## Repository Structure
 
